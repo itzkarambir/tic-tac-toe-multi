@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link rel="stylesheet" href="output.css">
+</head>
+
+<body class="bg-[url(../public/png/backgroing.jpg)] bg-center bg-cover">
+    <main class="w-full h-dvh  backdrop-opacity-50 flex flex-col  items-center  main1">
+        <header class="flex justify-between items-center w-full px-5 py-2 ">
+            <div class="turn flex flex-col justify-center"><img src="../public/png/0.png" class="w-[50px] h-[50px] " alt=""><span class="text-[19px] text-white">TURN</span></div>
+            <div class="reset"><img src="../public/png/restart.png" class="w-[40px]  restart" alt=""></div>
+        </header>
+        <div class="flex w-full justify-center items-center h-full">
+
+            <div class="grid bg-[url(../public/png/grid.png)] bg-center bg-cover grid-cols-[repeat(3,1fr)] grid-rows-[repeat(3,minmax(0,1fr))] w-[250px] h-[250px] gap-3">
+                <img src="" class="h-full w-full p-4 xo opacity-0" id="0"  alt="">
+                <img src="" class="h-full w-full p-4 xo opacity-0" id="1" alt="">
+                <img src="" class="h-full w-full p-4 xo opacity-0" id="2" alt="">
+                <img src="" class="h-full w-full p-4 xo opacity-0" id="3" alt="">
+                <img src="" class="h-full w-full p-4 xo opacity-0" id="4" alt="">
+                <img src="" class="h-full w-full p-4 xo opacity-0" id="5" alt="">
+                <img src="" class="h-full w-full p-4 xo opacity-0" id="6" alt="">
+                <img src="" class="h-full w-full p-4 xo opacity-0" id="7" alt="">
+                <img src="" class="h-full w-full p-4 xo opacity-0" id="8" alt="">
+            </div>
+           
+            
+            
+                
+
+
+        </div>
+
+
+    </main>
+    <main class="main2 hidden justify-center items-center w-full h-dvh flex-col gap-5">
+        <span class="capitalize text-[40px] text-white ">the x has won</span>
+        <img src="../public/png/0.png" class="w-[200px] h-[200px]" alt="">
+        <button class="replay text-[20px] bg-blue-400 text-white px-4 py-1 flex justify-center font-bold rounded-2xl items-center">Restart</button>
+    </main>
+    <main class="start flex flex-col justify-center items-center w-full h-dvh gap-4">
+        <span class="single text-white font-semibold px-2 py-1 bg-gray-500 rounded-2xl">Off-line</span>
+        <span class="multi text-white font-semibold px-2 py-1 bg-gray-500 rounded-2xl">Online</span>
+
+    </main>
+    <script src="index.js"></script>
+</body>
+
+</html>

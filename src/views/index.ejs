@@ -1,0 +1,139 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link rel="stylesheet" type="text/css" href="/stylesheets/output.css">
+</head>
+
+<body class=" bg-[url(/png/backgroing.jpg)] bg-center bg-cover">
+
+
+    <!-- enter your name -->
+    <main class="firstMain flex w-full h-dvh items-center justify-center">
+        <section class=" flex flex-col justify-center items-center rounded-2xl bg-gray-400 gap-5 p-[40px]  ">
+            <input type="text" placeholder="Enter your name  " required
+                class="name w-[200px] p-1 outline outline-black rounded-2xl">
+            <input type="submit"
+                class="enteringName text-white font-semibold text-[25px] uppercase px-4 py-1 bg-gray-500 rounded-2xl"
+                placeholder="enter">
+
+
+
+        </section>
+    </main> 
+
+    <!-- for the gameplay -->
+    <span class="single absolute top-[45%] left-[35%] z-20 text-white hidden font-semibold text-[25px] uppercase px-4 py-1 bg-gray-500 rounded-2xl">Waitin for the player</span>
+    <div class="you hidden absolute top-[40%] left-[44%] z-10 flex-col justify-center items-center h-fit w-fit p-6 bg-gray-700 rounded-2xl">
+        <img src="" class="w-[100px]" alt="">
+        <span class="text-[25px] text-white text-center font-semibold">you are</span>
+    </div>
+
+    <main class=" gameMain w-full h-dvh  backdrop-opacity-50 hidden flex-col  items-center  main1">
+        <header class="flex justify-between items-center w-full px-5 py-2 ">
+            <div class="turn flex flex-col justify-center"><img src="/png/0.png" class="w-[50px] h-[50px] " alt=""><span
+                    class="text-[19px] text-white">TURN</span></div>
+            <div class="scoreboard relative">
+                <span class=" playername text-[30px] font-semibold text-white absolute top-[16px] left-[40px]"></span>
+                <span class=" wins font-semibold text-[25px] absolute top-[21px] left-[200px]"></span>
+                <img src="/png/scoreboard.png" class="h-[80px]" alt="">
+                <span class=" opponentname text-[30px] font-semibold text-white absolute top-[16px] right-[50px]"></span>
+                <span class=" looses font-semibold text-[25px] absolute top-[21px] right-[200px]"></span>
+            </div>
+            <div class="reset"><img src="/png/restart.png" class="w-[40px]  restart" alt=""></div>
+        </header>
+        <div class="flex w-full justify-center items-center h-full">
+
+            <div
+                class="grid bg-[url(/png/grid.png)] bg-center bg-cover grid-cols-[repeat(3,1fr)] grid-rows-[repeat(3,minmax(0,1fr))] w-[250px] h-[250px] gap-3">
+                <img src="" class="h-full w-full p-4 xo opacity-0" id="0" alt="">
+                <img src="" class="h-full w-full p-4 xo opacity-0" id="1" alt="">
+                <img src="" class="h-full w-full p-4 xo opacity-0" id="2" alt="">
+                <img src="" class="h-full w-full p-4 xo opacity-0" id="3" alt="">
+                <img src="" class="h-full w-full p-4 xo opacity-0" id="4" alt="">
+                <img src="" class="h-full w-full p-4 xo opacity-0" id="5" alt="">
+                <img src="" class="h-full w-full p-4 xo opacity-0" id="6" alt="">
+                <img src="" class="h-full w-full p-4 xo opacity-0" id="7" alt="">
+                <img src="" class="h-full w-full p-4 xo opacity-0" id="8" alt="">
+            </div>
+
+
+
+
+
+
+        </div>
+
+
+    </main>
+
+    <!-- for the result of the game  -->
+
+    <main class="main2 hidden justify-center items-center w-full h-dvh flex-col gap-5">
+        <span class="capitalize text-[40px] text-white ">the x has won</span>
+        <img src="/png/0.png" class="w-[200px] h-[200px]" alt="">
+        <button
+            class="replay text-[20px] bg-blue-400 text-white px-4 py-1 flex justify-center font-bold rounded-2xl items-center">Restart</button>
+    </main>
+    
+
+
+    <!-- for selecting wheter to play online or offline  -->
+
+    <main class="secondMain hidden flex-col justify-center items-center w-full h-dvh gap-4">
+        <span
+            class="single text-white font-semibold text-[25px] uppercase px-4 py-1 bg-gray-500 rounded-2xl">Off-line</span>
+        <span
+            class="multi text-white font-semibold text-[25px] uppercase px-4 py-1 bg-gray-500 rounded-2xl">Online</span>
+
+    </main>
+
+    <!-- for creating the room or joining the room  -->
+
+    <main class="thirdMain hidden w-full h-dvh items-center justify-center">
+        <section class=" flex flex-col justify-center items-center rounded-2xl bg-gray-400 gap-5 p-[40px] ">
+            <div class="creat text-white font-semibold text-[25px] uppercase px-4 py-1 bg-gray-500 rounded-2xl">
+                creat a room
+            </div>
+            <div class="join text-white font-semibold text-[25px] uppercase px-4 py-1 bg-gray-500 rounded-2xl">
+                join a room
+            </div>
+
+
+        </section>
+    </main>
+
+    <!-- for joining the room  -->
+
+    <main class="fourthMain hidden w-full h-dvh items-center justify-center">
+        <section class=" flex flex-col justify-center items-center rounded-2xl bg-gray-400 gap-5 p-[40px]  ">
+            <input type="number" placeholder="Enter the room id "
+                class="w-[200px] p-1 outline outline-black rounded-2xl">
+            <div class="joining text-white font-semibold text-[25px] uppercase px-4 py-1 bg-gray-500 rounded-2xl">
+                Enter
+            </div>
+
+
+        </section>
+    </main>
+
+    <!-- for creating the room  -->
+    <main class="fifthMain hidden w-full h-dvh items-center justify-center">
+        <section class=" flex flex-col justify-center items-center rounded-2xl bg-gray-400 gap-5 p-[40px]  ">
+            <h1 class="text-[25px] text-white font-semibold">The room has been created wit id</h1>
+            <span class="text-[25px] text-red font-semibold">786</span>
+            <div class="creating text-white font-semibold text-[25px] uppercase px-4 py-1 bg-gray-500 rounded-2xl">
+                waiting for another player to join
+            </div>
+
+
+        </section>
+    </main>
+
+    <script src="/javascript/index.js"></script>
+</body>
+
+</html>
